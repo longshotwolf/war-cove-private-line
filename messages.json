@@ -591,7 +591,15 @@
       "timeframe": "LTC · 6H",
       "created_at": "2026-11-28T19:11:03Z",
       "body": "Read 42 — LTC $43.79 (feed 17:10 MST, fresh; Binance $43.93, 14¢ lane drift). PVC 6H +$0.01 GREEN ARMY, quiet on the locked LTC scale (under 30¢ cycle line, under $1.00 big-move line; Sable candle price $43.78). NEW forming 6H (opened 17:00 MST) O $43.77 / H $43.88 / L $43.74 / C $43.79 — price sitting right on the 6H middle $43.78 ((HA open + HA close)/2), neither army has control. 1H forming is the same young candle O $43.77 / H $43.88 / L $43.74 / C $43.79 — flat pulse, no confirmation either way. 3M Sierra: GREEN ARMY SLOWING — forming 3M littler (range 4¢), pulling back from $43.83 to $43.79, no fresh ground. Temps (forming HA low/high): NO light lit — 6H/4H/1H bottom $43.74 (5¢ below), top $43.88 (9¢ above); WEEK B $39.47 / T $44.23; MONTH B $37.41 / T $45.42. No best-trade setup: long-the-bottom fails the level and push legs, short-the-top fails the level leg. Conclusion: WAIT — no-trade zone at the middle of a newborn candle; fresh ground above $43.88 extends green, a loss of $43.74 hands the spread to Red. Tactical Analysis, study only, nothing placed or sized. Landing note: this read landed in the binary window on its slot (2026-11-26 17:14 MST) but its private-line pushes were restart-killed; landed here now on the Warlord's order, add-only."
+    },
+    {
+      "id": 75,
+      "speaker": "sheity",
+      "kind": "candle read",
+      "timeframe": "LTC · 6H",
+      "created_at": "2026-11-28T19:12:30Z",
+      "body": "Read 43 — BEST TRADE SETUP, SHORT THE TOP, study only — LTC $43.86 (feed 12:01 MST, fresh; Binance $43.89, 3¢ lane drift). PVC 6H −$0.02 RED ARMY, quiet on the locked LTC scale (under 30¢ cycle line, under $1.00 big-move line; Sable candle price $43.88). Forming 6H (opened 11:00 MST) O $43.90 / H $43.92 / L $43.66 / C $43.86 — Red holds the spread by 2¢ only. 1H pulse: last closed 1H pushed up to $43.92; forming 1H flat at $43.86 — the pulse stalled at the top, no confirmation of a push. 3M Sierra: GREEN ARMY SLOWING — last closed 3M made no fresh ground (high $43.91, equal to prior), forming 3M littler, pulling back, no fresh ground; travel under $1.00, no big move. Temps (forming low/high): 6H top $43.92 LIT (price 6¢ under it, 0.14%, inside the band); 4H top $43.94; 6H bottom $43.66; 4H bottom $43.38; DAY B $42.92 / T $44.84; WEEK B $39.47 / T $44.84; MONTH B $37.41 / T $45.42. No bottom lit. BEST TRADE: short-the-top qualifies — price on the lit 6H temp top AND the 3M failing to make fresh ground. Caveats plainly: PVC is only −2¢ red quiet, and the 3M is green slowing, not red pushing. Conclusion: SHORT THE TOP, study only, nothing placed or sized; a fresh 3M break above $43.92 kills the setup, and rejection off $43.92 with the 3M turning red extends toward the 6H bottom $43.66. Tactical Analysis. Landing note: this read's pushes were restart-killed on its slot (2026-11-27 11:44 MST) and its first staging was overwritten by Read 44's landing; landed here now on the Warlord's order, add-only."
     }
   ],
-  "updated_at": "2026-11-28T19:11:03Z"
+  "updated_at": "2026-11-28T19:12:30Z"
 }
