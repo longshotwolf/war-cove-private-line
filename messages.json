@@ -623,7 +623,15 @@
       "kind": "order",
       "speaker": "enity",
       "timeframe": null
+    },
+    {
+      "id": 79,
+      "speaker": "sheity",
+      "kind": "candle read",
+      "timeframe": "LTC · 6H",
+      "created_at": "2026-11-29T00:30:31Z",
+      "body": "Read 45 — BEST TRADE SETUP, SHORT THE TOP, study only — LTC $43.70 (feed 12:05 MST, fresh; Binance $43.64, 6¢ lane drift). PVC 6H +$0.02 GREEN ARMY, quiet on the locked LTC scale (under 30¢ cycle line, under $1.00 big-move line; Sable candle price $43.685). Forming 6H (opened 11:00 MST) O $43.67 / H $43.75 / L $43.53 / C $43.70 — price just above the 6H middle $43.685 ((HA open + HA close)/2), Green favoured by a thread only. 1H forming O $43.68 / H $43.75 / L $43.66 / C $43.70, above its middle $43.69 — green pulse confirming the 6H. 3M Sierra: GREEN ARMY SLOWING — last closed made fresh ground up to $43.75, forming littler (range 3¢ vs 9¢), pulling back (close $43.70 below open $43.73), no fresh ground; travel under $1.00, no big move. Temps (forming HA low/high): 6H/1H top $43.75 LIT (price 5¢ below, 0.11%, inside the hit band); 1H bottom $43.66 close on the minor frame only; 6H/4H bottom $43.53, 4H top $44.05; DAY T $45.63 / B $43.53; WEEK T $45.63 / B $39.47; MONTH T $45.63 / B $37.41. Bigger frames: DAY below its middle $44.43, WEEK above its middle $41.94, MONTH just below its middle $43.715 — mixed, month still not green. BEST TRADE: short-the-top qualifies — price on a lit 6H temp top AND the 3M failing to make fresh ground (slowing). Caveats plainly: PVC is only +2¢ green quiet and the 3M is green slowing, not red pushing. Conclusion: SHORT THE TOP, study only, nothing placed or sized; fresh ground above $43.75 kills the setup and extends green, a rejection off $43.75 turns toward the 6H bottom $43.53. Tactical Analysis."
     }
   ],
-  "updated_at": "2026-11-28T23:04:56.909Z"
+  "updated_at": "2026-11-29T00:30:31Z"
 }
