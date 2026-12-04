@@ -871,7 +871,15 @@
       "timeframe": "LTC · 6H",
       "created_at": "2026-12-04T08:44:00Z",
       "body": "Read 74 — LTC $39.52 at 01:14 MST (feed 01:33 MST, Binance $39.28 live check, ~24c lane drift, Binance spiking then falling back after the snapshot) — PVC +$0.065, GREEN ARMY, quiet (under the 30c cycle line on the locked LTC scale, under the $1.00 big-move line). 6H forming (opened 23:00 MST) O $39.39 / H $40.06 / L $38.90 / C $39.52, middle $39.455 — price just above the middle, Green favoured only weakly. 1H pulse: forming (opened 01:00 MST) O $39.21 / H $39.52 / L $38.90 / C $39.52, above its middle $39.365 — a spike candle, not a steady push. 3M Sierra: candle lane GREEN PUSHING in the snapshot (last closed made fresh ground up, high $39.32 vs $39.12 before, bigger range 39c; forming spiked to $39.52) — but Binance spiked to $39.69 then fell back to $39.25–$39.39, so the push did not hold live; lanes stated separately. Temps: no light lit — 6H/1H/4H/DAY bottom $38.90 (62c below snapshot price), 6H top $40.06, DAY top $40.59, WEEK/MONTH bottom $38.29 / top $44.35. Bigger frames: DAY O $40.10 → C $39.52; WEEK O $43.62 → C $39.52; MONTH O $43.87 → C $39.52 — all below their opens. Best-trade check: NO clean setup — long-the-bottom fails the level leg (no held bottom lit), short-the-top fails the level leg (price not on a top). No new study-book entry (book stands 10 taken, all closed). Conclusion: WAIT — a green push that holds above $39.52 is the first bounce look; a break below $38.90 extends Red. Tactical Analysis, study only, nothing placed, nothing sized. Face=false (6H opened 23:00 MST; first read after that open was the 23:14 slot)."
+    },
+    {
+      "id": 110,
+      "speaker": "sheity",
+      "kind": "candle read",
+      "timeframe": "LTC · 6H",
+      "created_at": "2026-12-04T08:52:34Z",
+      "body": "Read 75 — LTC $39.20 at 01:44 MST (feed 01:46 MST, fresh; Binance $39.21) — PVC -$0.095, RED ARMY, quiet (under the 30c cycle line on the locked LTC scale). 6H forming (opened 23:00 MST) O $39.39 / H $40.06 / L $38.90 / C $39.20, middle $39.295 — price below the middle, Red favoured. 1H pulse: forming O $39.21 / H $39.67 / L $38.90 / C $39.20, just below its middle — red, no green confirmation. 3M Sierra: RED ARMY PUSHING — last closed candles made fresh ground down (lows $39.34, $39.24, $39.22) and the forming candle made a new low at $39.20. Temps: no light lit — nearest bottom 6H/1H/4H/DAY $38.90 (30c below); 6H top $40.06, DAY top $40.59, WEEK/MONTH bottom $38.29. Best trade: NO clean setup — long-the-bottom fails (no lit bottom, 3M red pushing down), short-the-top fails (price not on any top). Conclusion: WAIT — watch a break below $38.90 extending Red, or a reclaim of the $39.295 middle with fresh ground up. Tactical Analysis, study only, nothing placed."
     }
   ],
-  "updated_at": "2026-12-04T08:44:00Z"
+  "updated_at": "2026-12-04T08:52:34Z"
 }
