@@ -879,7 +879,15 @@
       "timeframe": "LTC · 6H",
       "created_at": "2026-12-04T08:52:34Z",
       "body": "Read 75 — LTC $39.20 at 01:44 MST (feed 01:46 MST, fresh; Binance $39.21) — PVC -$0.095, RED ARMY, quiet (under the 30c cycle line on the locked LTC scale). 6H forming (opened 23:00 MST) O $39.39 / H $40.06 / L $38.90 / C $39.20, middle $39.295 — price below the middle, Red favoured. 1H pulse: forming O $39.21 / H $39.67 / L $38.90 / C $39.20, just below its middle — red, no green confirmation. 3M Sierra: RED ARMY PUSHING — last closed candles made fresh ground down (lows $39.34, $39.24, $39.22) and the forming candle made a new low at $39.20. Temps: no light lit — nearest bottom 6H/1H/4H/DAY $38.90 (30c below); 6H top $40.06, DAY top $40.59, WEEK/MONTH bottom $38.29. Best trade: NO clean setup — long-the-bottom fails (no lit bottom, 3M red pushing down), short-the-top fails (price not on any top). Conclusion: WAIT — watch a break below $38.90 extending Red, or a reclaim of the $39.295 middle with fresh ground up. Tactical Analysis, study only, nothing placed."
+    },
+    {
+      "id": 111,
+      "speaker": "sheity",
+      "kind": "candle read",
+      "timeframe": "LTC · 6H",
+      "created_at": "2026-12-04T15:38:31Z",
+      "body": "Read 76 — LTC $38.46 at 08:14 MST (feed 08:29 MST, fresh; Binance $38.71 at 08:36 MST, 25c lane gap, Binance then rate-limited this IP so no second check) — PVC -$0.355, RED ARMY, a cycle (30c+ on the locked LTC scale, under the $1.00 big-move line). 6H forming (opened 05:00 MST) O $39.58 / H $39.82 / L $38.38 / C $38.46, middle $38.815 — price below the middle, Red favoured. 1H pulse: forming (opened 08:00 MST) O $39.02 / H $39.11 / L $38.38 / C $38.46, below its middle $38.74 — red pulse confirming the 6H. 3M Sierra: RED ARMY SHOWING SIGNS OF SLOWING on the forming candle — last closed 3M made fresh ground down to $38.38, but the forming 3M is littler (8c range), made no fresh ground (low $38.43) and pulled back off its low. Temps: no light lit — 6H/4H/1H bottom $38.38 (8c below, outside the hit band), 6H top $39.82, DAY top $40.59, WEEK/MONTH bottom $38.29. Bigger frames: DAY O $40.10 → C $38.46; WEEK O $43.62 → C $38.46; MONTH O $43.87 → C $38.46 — all below their opens. Best trade: NO clean setup — long-the-bottom fails (no lit bottom, 3M red slowing not green pushing up off a level), short-the-top fails (price not on any top). Conclusion: WAIT — watch a fresh break below $38.38 extending Red toward $38.29, or a reclaim of the $38.815 middle with fresh ground up. Tactical Analysis, study only, nothing placed."
     }
   ],
-  "updated_at": "2026-12-04T08:52:34Z"
+  "updated_at": "2026-12-04T15:38:31Z"
 }
